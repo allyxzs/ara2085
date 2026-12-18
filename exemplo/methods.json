@@ -1,0 +1,64 @@
+{
+  "methods": [
+    {
+      "name": "Direct air capture + storage",
+      "method": "dac",
+      "capacity_mt": 50,
+      "cost_usd_t": 600,
+      "permanence_years": 10000,
+      "land_km2_per_mt": 10,
+      "energy_mwh_t": 2.0,
+      "maturity": 7
+    },
+    {
+      "name": "BECCS biomass plants",
+      "method": "beccs",
+      "capacity_mt": 200,
+      "cost_usd_t": 120,
+      "permanence_years": 1000,
+      "land_km2_per_mt": 800,
+      "energy_mwh_t": 0.3,
+      "maturity": 8
+    },
+    {
+      "name": "Biochar in soils",
+      "method": "biochar",
+      "capacity_mt": 150,
+      "cost_usd_t": 90,
+      "permanence_years": 500,
+      "land_km2_per_mt": 200,
+      "energy_mwh_t": 0.1,
+      "maturity": 8
+    },
+    {
+      "name": "Afforestation at scale",
+      "method": "afforestation",
+      "capacity_mt": 300,
+      "cost_usd_t": 40,
+      "permanence_years": 60,
+      "land_km2_per_mt": 2500,
+      "energy_mwh_t": 0.01,
+      "maturity": 9
+    },
+    {
+      "name": "Enhanced rock weathering",
+      "method": "weathering",
+      "capacity_mt": 100,
+      "cost_usd_t": 150,
+      "permanence_years": 10000,
+      "land_km2_per_mt": 50,
+      "energy_mwh_t": 0.5,
+      "maturity": 5
+    },
+    {
+      "name": "Soil carbon farming",
+      "method": "soil",
+      "capacity_mt": 180,
+      "cost_usd_t": 30,
+      "permanence_years": 20,
+      "land_km2_per_mt": 1500,
+      "energy_mwh_t": 0.02,
+      "maturity": 7
+    }
+  ]
+}
