@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520">
+<rect width="900" height="520" fill="#04140b"/>
+<text x="40" y="48" fill="#f8fafc" font-family="sans-serif" font-size="26" font-weight="bold">ARA 2085 — sink columns by method score (demo)</text>
+<rect x="60" y="134" width="78" height="306" rx="14" fill="#4ade80"/>
+<text x="68" y="122" fill="#bbf7d0" font-family="sans-serif" font-size="18" font-weight="bold">85.0</text>
+<text x="60" y="468" fill="#e2e8f0" font-family="sans-serif" font-size="13">Enhanced</text>
+<text x="60" y="490" fill="#94a3b8" font-family="sans-serif" font-size="13">100 Mt eff.</text>
+<rect x="195" y="141" width="78" height="299" rx="14" fill="#2dd4bf"/>
+<text x="203" y="129" fill="#bbf7d0" font-family="sans-serif" font-size="18" font-weight="bold">83.1</text>
+<text x="195" y="468" fill="#e2e8f0" font-family="sans-serif" font-size="13">BECCS</text>
+<text x="195" y="490" fill="#94a3b8" font-family="sans-serif" font-size="13">150 Mt eff.</text>
+<rect x="330" y="141" width="78" height="299" rx="14" fill="#4ade80"/>
+<text x="338" y="129" fill="#bbf7d0" font-family="sans-serif" font-size="18" font-weight="bold">83.0</text>
+<text x="330" y="468" fill="#e2e8f0" font-family="sans-serif" font-size="13">Biochar</text>
+<text x="330" y="490" fill="#94a3b8" font-family="sans-serif" font-size="13">101.2 Mt eff.</text>
+<rect x="465" y="154" width="78" height="286" rx="14" fill="#2dd4bf"/>
+<text x="473" y="142" fill="#bbf7d0" font-family="sans-serif" font-size="18" font-weight="bold">79.4</text>
+<text x="465" y="468" fill="#e2e8f0" font-family="sans-serif" font-size="13">Direct</text>
+<text x="465" y="490" fill="#94a3b8" font-family="sans-serif" font-size="13">50 Mt eff.</text>
+<rect x="600" y="180" width="78" height="260" rx="14" fill="#4ade80"/>
+<text x="608" y="168" fill="#bbf7d0" font-family="sans-serif" font-size="18" font-weight="bold">72.1</text>
+<text x="600" y="468" fill="#e2e8f0" font-family="sans-serif" font-size="13">Afforestation</text>
+<text x="600" y="490" fill="#94a3b8" font-family="sans-serif" font-size="13">133.4 Mt eff.</text>
+<rect x="735" y="204" width="78" height="236" rx="14" fill="#2dd4bf"/>
+<text x="743" y="192" fill="#bbf7d0" font-family="sans-serif" font-size="18" font-weight="bold">65.6</text>
+<text x="735" y="468" fill="#e2e8f0" font-family="sans-serif" font-size="13">Soil</text>
+<text x="735" y="490" fill="#94a3b8" font-family="sans-serif" font-size="13">58.5 Mt eff.</text>
+</svg>
